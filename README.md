@@ -1,5 +1,7 @@
 # 即时通讯系统
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 > Java 程序课程设计（2026-2027-1）
 > Socket 长连接 · 单聊群聊 · 离线消息 · 消息持久化
 
